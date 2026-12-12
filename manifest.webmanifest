@@ -1,0 +1,12 @@
+
+{
+  "name": "MOD GAME STORE",
+  "short_name": "MOD STORE",
+  "description": "فروشگاه معرفی بازی‌های موبایلی",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#39ff14",
+  "lang": "fa",
+  "dir": "rtl"
+}
